@@ -25,21 +25,11 @@ COINS = [
     {"id": "AVAX",  "cgId": "avalanche-2"},
     {"id": "DOT",   "cgId": "polkadot"},
     {"id": "LINK",  "cgId": "chainlink"},
-    {"id": "TRX",   "cgId": "tron"},
-    {"id": "MATIC", "cgId": "matic-network"},
     {"id": "LTC",   "cgId": "litecoin"},
     {"id": "UNI",   "cgId": "uniswap"},
     {"id": "ATOM",  "cgId": "cosmos"},
-    {"id": "XLM",   "cgId": "stellar"},
     {"id": "BCH",   "cgId": "bitcoin-cash"},
-    {"id": "ETC",   "cgId": "ethereum-classic"},
-    {"id": "APT",   "cgId": "aptos"},
-    {"id": "HBAR",  "cgId": "hedera-hashgraph"},
-    {"id": "ARB",   "cgId": "arbitrum"},
-    {"id": "VET",   "cgId": "vechain"},
-    {"id": "OP",    "cgId": "optimism"},
-    {"id": "AAVE",  "cgId": "aave"},
-    {"id": "FIL",   "cgId": "filecoin"},
+    {"id": "MATIC", "cgId": "matic-network"},
 ]
 CG_IDS = ",".join(c["cgId"] for c in COINS)
 
@@ -229,7 +219,7 @@ body{background:#050a0e;color:#e0e8ef;font-family:'Space Mono',monospace}
 </head>
 <body>
 <div class="hdr">
-  <div class="logo"><div class="icon">⚡</div><div><div class="lt">AUTOBOT IA</div><div class="ls">SERVIDOR 24/7 · PAPER TRADING · 25 MONEDAS</div></div></div>
+  <div class="logo"><div class="icon">⚡</div><div><div class="lt">AUTOBOT IA</div><div class="ls">SERVIDOR 24/7 · PAPER TRADING · 15 MONEDAS</div></div></div>
   <div class="hstats" id="hs">Cargando...</div>
 </div>
 <div class="wrap">

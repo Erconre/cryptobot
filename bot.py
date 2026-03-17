@@ -23,48 +23,23 @@ COINS = [
     {"id": "DOGE",  "cgId": "dogecoin"},
     {"id": "ADA",   "cgId": "cardano"},
     {"id": "AVAX",  "cgId": "avalanche-2"},
-    {"id": "SHIB",  "cgId": "shiba-inu"},
     {"id": "DOT",   "cgId": "polkadot"},
     {"id": "LINK",  "cgId": "chainlink"},
     {"id": "TRX",   "cgId": "tron"},
     {"id": "MATIC", "cgId": "matic-network"},
-    {"id": "TON",   "cgId": "the-open-network"},
     {"id": "LTC",   "cgId": "litecoin"},
     {"id": "UNI",   "cgId": "uniswap"},
     {"id": "ATOM",  "cgId": "cosmos"},
     {"id": "XLM",   "cgId": "stellar"},
     {"id": "BCH",   "cgId": "bitcoin-cash"},
     {"id": "ETC",   "cgId": "ethereum-classic"},
-    {"id": "FIL",   "cgId": "filecoin"},
     {"id": "APT",   "cgId": "aptos"},
     {"id": "HBAR",  "cgId": "hedera-hashgraph"},
     {"id": "ARB",   "cgId": "arbitrum"},
     {"id": "VET",   "cgId": "vechain"},
     {"id": "OP",    "cgId": "optimism"},
-    {"id": "MKR",   "cgId": "maker"},
-    {"id": "GRT",   "cgId": "the-graph"},
     {"id": "AAVE",  "cgId": "aave"},
-    {"id": "ALGO",  "cgId": "algorand"},
-    {"id": "FTM",   "cgId": "fantom"},
-    {"id": "SAND",  "cgId": "the-sandbox"},
-    {"id": "MANA",  "cgId": "decentraland"},
-    {"id": "AXS",   "cgId": "axie-infinity"},
-    {"id": "THETA", "cgId": "theta-token"},
-    {"id": "EOS",   "cgId": "eos"},
-    {"id": "XTZ",   "cgId": "tezos"},
-    {"id": "CAKE",  "cgId": "pancakeswap-token"},
-    {"id": "SNX",   "cgId": "synthetix-network-token"},
-    {"id": "CRV",   "cgId": "curve-dao-token"},
-    {"id": "ZEC",   "cgId": "zcash"},
-    {"id": "COMP",  "cgId": "compound-governance-token"},
-    {"id": "1INCH", "cgId": "1inch"},
-    {"id": "ENJ",   "cgId": "enjincoin"},
-    {"id": "BAT",   "cgId": "basic-attention-token"},
-    {"id": "CHZ",   "cgId": "chiliz"},
-    {"id": "HOT",   "cgId": "holotoken"},
-    {"id": "ZIL",   "cgId": "zilliqa"},
-    {"id": "ROSE",  "cgId": "oasis-network"},
-    {"id": "ONE",   "cgId": "harmony"},
+    {"id": "FIL",   "cgId": "filecoin"},
 ]
 CG_IDS = ",".join(c["cgId"] for c in COINS)
 
@@ -254,7 +229,7 @@ body{background:#050a0e;color:#e0e8ef;font-family:'Space Mono',monospace}
 </head>
 <body>
 <div class="hdr">
-  <div class="logo"><div class="icon">⚡</div><div><div class="lt">AUTOBOT IA</div><div class="ls">SERVIDOR 24/7 · PAPER TRADING · 50 MONEDAS</div></div></div>
+  <div class="logo"><div class="icon">⚡</div><div><div class="lt">AUTOBOT IA</div><div class="ls">SERVIDOR 24/7 · PAPER TRADING · 25 MONEDAS</div></div></div>
   <div class="hstats" id="hs">Cargando...</div>
 </div>
 <div class="wrap">
